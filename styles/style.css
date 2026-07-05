@@ -1,0 +1,19 @@
+#links-container {
+  display: flex;
+  gap: 5px;
+  /* justify-content: space-between; */
+}
+#links-container li {
+  list-style: none;
+}
+
+#links-container li a {
+  text-decoration: none;
+  font-size: 1.25rem;
+  padding: 0 10px;
+  cursor: pointer;
+}
+
+#links-container li a:hover {
+  background-color: grey;
+}
